@@ -1,0 +1,65 @@
+{
+    "nav": {
+      "dashboard": "Dashboard",
+      "meetings": "Meetings",
+      "actions": "Action Items",
+      "search": "Search",
+      "settings": "Settings"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Your meeting intelligence hub",
+      "totalMeetings": "Total Meetings",
+      "actionItems": "Action Items",
+      "decisions": "Decisions",
+      "completed": "Completed",
+      "recentMeetings": "Recent Meetings",
+      "noMeetings": "No meetings yet",
+      "newMeeting": "New Meeting"
+    },
+    "meeting": {
+      "record": "Record Meeting",
+      "upload": "Upload Audio",
+      "paste": "Paste Transcript",
+      "processing": "Processing your meeting...",
+      "summary": "Summary",
+      "actions": "Action Items",
+      "decisions": "Decisions",
+      "participants": "Participants",
+      "transcript": "Transcript",
+      "noActions": "No action items found",
+      "noDecisions": "No decisions found"
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Manage your preferences and team",
+      "account": "Account",
+      "language": "Language Preference",
+      "languageDesc": "Choose your language for UI and notifications",
+      "contacts": "Team Contacts",
+      "contactsDesc": "Add teammates so they get notified when assigned tasks",
+      "addContact": "Add Contact",
+      "fullName": "Full Name",
+      "email": "Email",
+      "role": "Role (optional)",
+      "addToTeam": "Add to Team",
+      "digest": "Daily Email Digest",
+      "digestDesc": "Get a daily summary of pending action items",
+      "saveSettings": "Save Settings",
+      "saving": "Saving...",
+      "saved": "Settings saved!",
+      "saveLanguage": "Save Language",
+      "languageSaved": "Language saved!"
+    },
+    "common": {
+      "loading": "Loading...",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "save": "Save",
+      "back": "Back",
+      "viewAll": "View All",
+      "noData": "No data found",
+      "signedIn": "Signed in via magic link"
+    }
+  }
+  

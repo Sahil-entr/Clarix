@@ -1,0 +1,65 @@
+{
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "meetings": "Réunions",
+      "actions": "Tâches",
+      "search": "Rechercher",
+      "settings": "Paramètres"
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "subtitle": "Votre hub d'intelligence de réunion",
+      "totalMeetings": "Total des Réunions",
+      "actionItems": "Tâches",
+      "decisions": "Décisions",
+      "completed": "Terminé",
+      "recentMeetings": "Réunions Récentes",
+      "noMeetings": "Aucune réunion pour l'instant",
+      "newMeeting": "Nouvelle Réunion"
+    },
+    "meeting": {
+      "record": "Enregistrer la Réunion",
+      "upload": "Télécharger l'Audio",
+      "paste": "Coller la Transcription",
+      "processing": "Traitement de votre réunion...",
+      "summary": "Résumé",
+      "actions": "Tâches",
+      "decisions": "Décisions",
+      "participants": "Participants",
+      "transcript": "Transcription",
+      "noActions": "Aucune tâche trouvée",
+      "noDecisions": "Aucune décision trouvée"
+    },
+    "settings": {
+      "title": "Paramètres",
+      "subtitle": "Gérez vos préférences et votre équipe",
+      "account": "Compte",
+      "language": "Préférence de Langue",
+      "languageDesc": "Choisissez votre langue pour l'interface et les notifications",
+      "contacts": "Contacts de l'Équipe",
+      "contactsDesc": "Ajoutez des coéquipiers pour les notifier lorsqu'ils sont assignés",
+      "addContact": "Ajouter un Contact",
+      "fullName": "Nom Complet",
+      "email": "E-mail",
+      "role": "Rôle (optionnel)",
+      "addToTeam": "Ajouter à l'Équipe",
+      "digest": "Résumé Quotidien par E-mail",
+      "digestDesc": "Recevez un résumé quotidien des tâches en attente",
+      "saveSettings": "Enregistrer les Paramètres",
+      "saving": "Enregistrement...",
+      "saved": "Paramètres enregistrés!",
+      "saveLanguage": "Enregistrer la Langue",
+      "languageSaved": "Langue enregistrée!"
+    },
+    "common": {
+      "loading": "Chargement...",
+      "delete": "Supprimer",
+      "cancel": "Annuler",
+      "save": "Enregistrer",
+      "back": "Retour",
+      "viewAll": "Voir Tout",
+      "noData": "Aucune donnée trouvée",
+      "signedIn": "Connecté via lien magique"
+    }
+  }
+  

@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Timing Functions ── */
+:root {
+  --ease-spring:    cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  --ease-out-expo:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out:    cubic-bezier(0.45, 0, 0.55, 1);
+  --ease-elastic:   cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background:
+    radial-gradient(1200px 700px at 18% 0%, rgba(168,85,247,0.16) 0%, rgba(168,85,247,0) 62%),
+    radial-gradient(900px 600px at 85% 12%, rgba(236,72,153,0.10) 0%, rgba(236,72,153,0) 58%),
+    linear-gradient(180deg, #fbf7ff 0%, #f1f5ff 45%, #f8fafc 100%);
+  background-attachment: fixed;
+  color: #111827;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.3); }
+
+input::placeholder, textarea::placeholder { color: #374151; }
+input:focus, textarea:focus { outline: none; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+/* ══════════════════════════════════════════
+   Clarix — APPLE-STYLE MOTION SYSTEM
+══════════════════════════════════════════ */
+
+/* ── Core ── */
+@keyframes softFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes subtleFadeOut {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+
+/* ── Spring ── */
+@keyframes springExpand {
+  0%   { transform: scale(0.92); opacity: 0; }
+  60%  { transform: scale(1.02); opacity: 1; }
+  100% { transform: scale(1);    opacity: 1; }
+}
+@keyframes springCollapse {
+  0%   { transform: scale(1);    opacity: 1; }
+  100% { transform: scale(0.92); opacity: 0; }
+}
+@keyframes elasticSettle {
+  0%   { transform: scale(0.8);  opacity: 0; }
+  50%  { transform: scale(1.05); opacity: 1; }
+  75%  { transform: scale(0.97); opacity: 1; }
+  100% { transform: scale(1);    opacity: 1; }
+}
+
+/* ── Slide ── */
+@keyframes easeSlideIn {
+  from { transform: translateY(16px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+@keyframes easeSlideOut {
+  from { transform: translateY(0);    opacity: 1; }
+  to   { transform: translateY(16px); opacity: 0; }
+}
+@keyframes listStaggerReveal {
+  from { transform: translateX(-12px); opacity: 0; }
+  to   { transform: translateX(0);     opacity: 1; }
+}
+@keyframes rowSlideFade {
+  from { transform: translateX(-8px); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+
+/* ── Content ── */
+@keyframes contentReveal {
+  from { transform: translateY(24px) scale(0.98); opacity: 0; filter: blur(4px); }
+  to   { transform: translateY(0)    scale(1);    opacity: 1; filter: blur(0);   }
+}
+@keyframes blurFadeIn {
+  from { opacity: 0; filter: blur(8px);  transform: scale(0.98); }
+  to   { opacity: 1; filter: blur(0px);  transform: scale(1);    }
+}
+@keyframes gentleScaleIn {
+  from { transform: scale(0.96); opacity: 0; }
+  to   { transform: scale(1);    opacity: 1; }
+}
+
+/* ── Page ── */
+@keyframes pageEnter {
+  from { opacity: 0; transform: translateY(12px) scale(0.99); filter: blur(2px); }
+  to   { opacity: 1; transform: translateY(0)    scale(1);    filter: blur(0);   }
+}
+
+/* ── Cards ── */
+@keyframes cardStaggerIn {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* ── Numbers ── */
+@keyframes numberCountEase {
+  from { transform: translateY(8px);  opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+@keyframes dataPulse {
+  0%,100% { opacity: 1;    transform: scale(1);    }
+  50%      { opacity: 0.6; transform: scale(0.97); }
+}
+
+/* ── Charts ── */
+@keyframes barGrow {
+  from { transform: scaleY(0); opacity: 0; transform-origin: bottom; }
+  to   { transform: scaleY(1); opacity: 1; transform-origin: bottom; }
+}
+@keyframes ringProgressDraw {
+  from { stroke-dashoffset: 440; }
+  to   { stroke-dashoffset: var(--progress, 0); }
+}
+@keyframes lineDraw {
+  from { stroke-dashoffset: 1000; opacity: 0; }
+  to   { stroke-dashoffset: 0;    opacity: 1; }
+}
+
+/* ── Loading ── */
+@keyframes shimmerSweep {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}
+@keyframes skeletonFade {
+  0%,100% { opacity: 0.4; }
+  50%      { opacity: 0.8; }
+}
+@keyframes stateCrossfade {
+  from { opacity: 0; transform: scale(0.98); }
+  to   { opacity: 1; transform: scale(1);    }
+}
+
+/* ── Toast ── */
+@keyframes toastSlideIn {
+  from { transform: translateX(120%); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+@keyframes toastSlideOut {
+  from { transform: translateX(0);    opacity: 1; }
+  to   { transform: translateX(120%); opacity: 0; }
+}
+
+/* ── Glow ── */
+@keyframes focusGlow {
+  0%,100% { box-shadow: 0 0 0 0 rgba(168,85,247,0); }
+  50%      { box-shadow: 0 0 22px 6px rgba(168,85,247,0.22); }
+}
+@keyframes focusRingGlow {
+  0%,100% { box-shadow: 0 0 0 0px rgba(168,85,247,0.35); }
+  50%      { box-shadow: 0 0 0 4px rgba(168,85,247,0.18); }
+}
+
+/* ── Particles ── */
+@keyframes floatUp {
+  0%   { transform: translateY(0)     scale(1);    opacity: 0.6; }
+  50%  { transform: translateY(-20px) scale(1.05); opacity: 0.3; }
+  100% { transform: translateY(-40px) scale(0.95); opacity: 0;   }
+}
+@keyframes particleDrift {
+  0%   { transform: translate(0, 0)       rotate(0deg);   opacity: 0; }
+  10%  { opacity: 0.6; }
+  90%  { opacity: 0.2; }
+  100% { transform: translate(var(--dx), var(--dy)) rotate(360deg); opacity: 0; }
+}
+
+/* ── Depth ── */
+@keyframes depthParallax {
+  from { transform: translateY(-6px); }
+  to   { transform: translateY(6px);  }
+}
+
+/* ── Cursor ── */
+@keyframes cursorAffordance {
+  0%,100% { transform: scale(1);    }
+  50%      { transform: scale(1.08); }
+}
+
+/* ── Utility classes ── */
+.anim-softFadeIn    { animation: softFadeIn    0.4s var(--ease-out-expo) both; }
+.anim-springExpand  { animation: springExpand  0.5s var(--ease-spring)   both; }
+.anim-contentReveal { animation: contentReveal 0.5s var(--ease-out-expo) both; }
+.anim-blurFadeIn    { animation: blurFadeIn    0.5s var(--ease-out-expo) both; }
+.anim-pageEnter     { animation: pageEnter     0.45s var(--ease-out-expo) both; }
+.anim-easeSlideIn   { animation: easeSlideIn   0.4s var(--ease-out-expo) both; }
+.anim-elasticSettle { animation: elasticSettle 0.6s var(--ease-spring)   both; }
+.anim-shimmer {
+  background: linear-gradient(90deg, rgba(0,0,0,0.04) 25%, rgba(0,0,0,0.08) 50%, rgba(0,0,0,0.04) 75%);
+  background-size: 200% 100%;
+  animation: shimmerSweep 1.6s infinite;
+}

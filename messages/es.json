@@ -1,0 +1,65 @@
+{
+    "nav": {
+      "dashboard": "Panel",
+      "meetings": "Reuniones",
+      "actions": "Tareas",
+      "search": "Buscar",
+      "settings": "Configuración"
+    },
+    "dashboard": {
+      "title": "Panel",
+      "subtitle": "Tu centro de inteligencia de reuniones",
+      "totalMeetings": "Total de Reuniones",
+      "actionItems": "Tareas",
+      "decisions": "Decisiones",
+      "completed": "Completado",
+      "recentMeetings": "Reuniones Recientes",
+      "noMeetings": "Aún no hay reuniones",
+      "newMeeting": "Nueva Reunión"
+    },
+    "meeting": {
+      "record": "Grabar Reunión",
+      "upload": "Subir Audio",
+      "paste": "Pegar Transcripción",
+      "processing": "Procesando tu reunión...",
+      "summary": "Resumen",
+      "actions": "Tareas",
+      "decisions": "Decisiones",
+      "participants": "Participantes",
+      "transcript": "Transcripción",
+      "noActions": "No se encontraron tareas",
+      "noDecisions": "No se encontraron decisiones"
+    },
+    "settings": {
+      "title": "Configuración",
+      "subtitle": "Gestiona tus preferencias y equipo",
+      "account": "Cuenta",
+      "language": "Preferencia de Idioma",
+      "languageDesc": "Elige tu idioma para la UI y notificaciones",
+      "contacts": "Contactos del Equipo",
+      "contactsDesc": "Agrega compañeros para notificarles cuando se les asignen tareas",
+      "addContact": "Agregar Contacto",
+      "fullName": "Nombre Completo",
+      "email": "Correo Electrónico",
+      "role": "Rol (opcional)",
+      "addToTeam": "Agregar al Equipo",
+      "digest": "Resumen Diario por Email",
+      "digestDesc": "Recibe un resumen diario de tareas pendientes",
+      "saveSettings": "Guardar Configuración",
+      "saving": "Guardando...",
+      "saved": "¡Configuración guardada!",
+      "saveLanguage": "Guardar Idioma",
+      "languageSaved": "¡Idioma guardado!"
+    },
+    "common": {
+      "loading": "Cargando...",
+      "delete": "Eliminar",
+      "cancel": "Cancelar",
+      "save": "Guardar",
+      "back": "Volver",
+      "viewAll": "Ver Todo",
+      "noData": "No se encontraron datos",
+      "signedIn": "Conectado mediante enlace mágico"
+    }
+  }
+  
